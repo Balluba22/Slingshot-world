@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-12_Mikulas_Kupa.json",
+    "name": "Mikulás Kupa",
+    "date": "2026-12-12",
+    "players": 31,
+    "shots": 1500,
+    "venue": "Keszegfalva"
+  },
+  {
     "file": "2026-11-07_Tomzoon_kupa.json",
     "name": "Tomzoon kupa",
     "date": "2026-11-07",
