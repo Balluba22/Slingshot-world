@@ -197,12 +197,12 @@
    1
   ],
   "wsa": [
-   false,
-   false,
-   false,
-   false,
-   false,
-   false
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
   ],
   "skins": {},
   "lineups": {
@@ -2629,7 +2629,7 @@
   },
   "so": [],
   "nid": 33,
-  "edit": 20,
+  "edit": 7,
   "ptsC": {
    "F": {
     "3": 15,
