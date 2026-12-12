@@ -9,137 +9,164 @@
    {
     "id": 1,
     "name": "Pok Emma",
-    "cat": "C"
+    "cat": "C",
+    "pid": 41
    },
    {
     "id": 2,
     "name": "Telek Vanessza",
-    "cat": "C"
+    "cat": "C",
+    "pid": 16
    },
    {
     "id": 3,
     "name": "Pok András",
-    "cat": "C"
+    "cat": "C",
+    "pid": 32
    },
    {
     "id": 4,
     "name": "Kun József",
-    "cat": "B"
+    "cat": "B",
+    "pid": 8
    },
    {
     "id": 6,
     "name": "Pok Attila",
-    "cat": "B"
+    "cat": "B",
+    "pid": 21
    },
    {
     "id": 7,
     "name": "Gulyás Alexandra",
-    "cat": "F"
+    "cat": "F",
+    "pid": 19
    },
    {
     "id": 8,
     "name": "Csöngető Csaba",
-    "cat": "B"
+    "cat": "B",
+    "pid": 38
    },
    {
     "id": 9,
     "name": "Ladislav Tvrudy",
-    "cat": "B"
+    "cat": "B",
+    "pid": 14
    },
    {
     "id": 10,
     "name": "Király Márk",
-    "cat": "B"
+    "cat": "B",
+    "pid": 20
    },
    {
     "id": 11,
     "name": "Bálint Sándor",
-    "cat": "B"
+    "cat": "B",
+    "pid": 11
    },
    {
     "id": 12,
     "name": "Nagy Marianna",
-    "cat": "F"
+    "cat": "F",
+    "pid": 2
    },
    {
     "id": 13,
     "name": "Kovács Tamás",
-    "cat": "B"
+    "cat": "B",
+    "pid": 13
    },
    {
     "id": 14,
     "name": "Telek Imre",
-    "cat": "B"
+    "cat": "B",
+    "pid": 5
    },
    {
     "id": 15,
     "name": "Gábos Barna",
-    "cat": "B"
+    "cat": "B",
+    "pid": 39
    },
    {
     "id": 16,
     "name": "Révai Stefan",
-    "cat": "B"
+    "cat": "B",
+    "pid": 24
    },
    {
     "id": 17,
     "name": "Pavel Bortel",
-    "cat": "B"
+    "cat": "B",
+    "pid": 25
    },
    {
     "id": 18,
     "name": "Viliam Kalincik",
-    "cat": "B"
+    "cat": "B",
+    "pid": 7
    },
    {
     "id": 19,
     "name": "Fehér István",
-    "cat": "B"
+    "cat": "B",
+    "pid": 17
    },
    {
     "id": 20,
     "name": "Nyerges Norbert",
-    "cat": "B"
+    "cat": "B",
+    "pid": 40
    },
    {
     "id": 21,
     "name": "Bánfarkas Imre",
-    "cat": "B"
+    "cat": "B",
+    "pid": 3
    },
    {
     "id": 22,
     "name": "Zimmerman Tibor",
-    "cat": "B"
+    "cat": "B",
+    "pid": 26
    },
    {
     "id": 23,
     "name": "Misa Danisu",
-    "cat": "B"
+    "cat": "B",
+    "pid": 27
    },
    {
     "id": 24,
     "name": "Stefan Mazur",
-    "cat": "B"
+    "cat": "B",
+    "pid": 28
    },
    {
     "id": 25,
     "name": "Jan Linhart",
-    "cat": "B"
+    "cat": "B",
+    "pid": 29
    },
    {
     "id": 26,
     "name": "Molnár Tamás",
-    "cat": "B"
+    "cat": "B",
+    "pid": 33
    },
    {
     "id": 27,
     "name": "Frantisek Ágé Zrérina",
-    "cat": "B"
+    "cat": "B",
+    "pid": 30
    },
    {
     "id": 28,
     "name": "David Ryzy",
-    "cat": "B"
+    "cat": "B",
+    "pid": 31
    },
    {
     "id": 29,
